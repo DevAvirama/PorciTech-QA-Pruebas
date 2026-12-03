@@ -34,5 +34,8 @@
 | **Código / ubicación del script** | `porcitech_mobile/test/` (`api_base_url_test.dart`, `dashboard_summary_model_test.dart`, `modo_recoleccion_test.dart`, `widget_test.dart`, etc.). |
 | **Comando / procedimiento de ejecución** | `cd porcitech_mobile && flutter test` |
 | **Resultado de ejecución** | **`00:05 +86: All tests passed!`** (86 de 86 pruebas unitarias y de widgets aprobadas en 5 segundos). |
-| **Captura / reporte / log** | `./scripts/pytest_y_flutter_report.txt` |
+| **Captura / reporte / log** | `./scripts/pytest_y_flutter_report.txt` y `../05_Ambiente_y_Ejecucion_3.3.5/evidencias/EX-AUTO_03_santiago_flutter.png` |
 | **Limitaciones y mantenimiento requerido** | Las pruebas corren con mocks/entorno de widgets sin emulador físico de cámara trasera ni sensor de red real; complementan las pruebas manuales en dispositivo Android en galpón. |
+
+### Evidencia de Ejecución en Terminal (`flutter test`)
+![Ejecución Flutter Test en Terminal](../05_Ambiente_y_Ejecucion_3.3.5/evidencias/EX-AUTO_03_santiago_flutter.png)
