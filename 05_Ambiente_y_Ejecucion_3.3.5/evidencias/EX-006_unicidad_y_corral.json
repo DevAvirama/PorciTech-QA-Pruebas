@@ -1,11 +1,11 @@
 {
-  "timestamp_utc": "2026-12-03T18:13:04.946600+00:00",
+  "timestamp_utc": "2026-12-03T22:05:45.681189+00:00",
   "caso": "CP-006",
   "requisito": "RF-05",
-  "arete_sintetico": "PT-QA-58F8AD",
+  "arete_sintetico": "PT-QA-713718",
   "creacion_status": 201,
   "duplicado_status": 400,
-  "duplicado_body": "{\"detail\":\"Ya existe un animal registrado con el arete 'PT-QA-58F8AD' o QR 'QR-PT-QA-58F8AD'.\"}",
+  "duplicado_body": "{\"detail\":\"Ya existe un animal registrado con el arete 'PT-QA-713718' o QR 'QR-PT-QA-713718'.\"}",
   "borrado_corral_ocupado_status": 400,
   "borrado_corral_body": "{\"detail\":\"No se puede eliminar un corral con animales asignados. Trasládelos primero.\"}"
 }
