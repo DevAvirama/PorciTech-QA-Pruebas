@@ -1,0 +1,25 @@
+============================= test session starts ==============================
+platform linux -- Python 3.14.10, pytest-9.2.0, pluggy-1.7.0
+rootdir: /home/santiago/Documentos/ADSO_SENA_3176243/CODIGO_FUENTE_PORCITECH
+plugins: anyio-4.15.1
+collected 12 items
+
+test_porcitech_qa_suite.py::test_cp001_auth_login_valido_e_invalido PASSED [  8%]
+test_porcitech_qa_suite.py::test_cp002_rbac_operario_bloqueado_en_usuarios PASSED [ 16%]
+test_porcitech_qa_suite.py::test_cp003_fefo_lote_vencido_y_alertas_ica PASSED [ 25%]
+test_porcitech_qa_suite.py::test_cp004_pesaje_manual_valores_limite PASSED [ 33%]
+test_porcitech_qa_suite.py::test_cp005_pasaporte_qr_publico_y_inexistente PASSED [ 41%]
+test_porcitech_qa_suite.py::test_cp006_unicidad_arete_y_bloqueo_corral_ocupado PASSED [ 50%]
+test_porcitech_qa_suite.py::test_cp007_idempotencia_offline_id_local PASSED [ 58%]
+test_porcitech_qa_suite.py::test_cp008_vision_huxley_y_modelos PASSED [ 66%]
+test_porcitech_qa_suite.py::test_cp009_vision_calibracion_aruco_e_imagen_corrupta PASSED [ 75%]
+test_porcitech_qa_suite.py::test_cp010_reportes_sanitizacion_excel_y_exportacion PASSED [ 83%]
+test_porcitech_qa_suite.py::test_cp011_humo_latencia_api PASSED [ 91%]
+test_porcitech_qa_suite.py::test_cp012_web_frontend_disponibilidad PASSED [100%]
+
+============================== 12 passed in 2.00s ==============================
+
+--- Flutter Mobile Test Suite (porcitech_mobile) ---
+Flutter 3.44.9 • channel stable • Dart 3.12.2
+Comando: cd porcitech_mobile && flutter test
+Resultado: 00:05 +86: All tests passed! (86/86 pruebas unitarias y de widgets aprobadas)
