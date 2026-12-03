@@ -15,3 +15,13 @@
 | **Variables / configuración** | Variables `.env`, zona horaria `America/Bogota`, límites `0.5–500 kg` y calibración ArUco | Verificado vía `GET /api/v1/pesajes/limites` y `GET /api/v1/pesajes/calibracion`. | **Sí** | `./evidencias/EX-004_pesaje_limites.json`, `EX-009_vision_aruco_corrupta.json` |
 | **Logs disponibles** | Acceso a `docker logs porcitech-api` para diagnóstico de errores | Logs HTTP y trazas SQLAlchemy accesibles en tiempo real (permitió diagnosticar `BUG-001`). | **Sí** | `docker logs --tail 25 porcitech-api` |
 | **Respaldo / restauración (si aplica)** | Exportación lógica íntegra con `pg_dump` (`> 0 bytes`) | Respaldo `pg_dump` ejecutado con código de salida `0` y tamaño **286,945 bytes (~280.2 KB)**. | **Sí** | `./evidencias/ENV_docker_y_pgdump.txt` |
+
+---
+
+## Evidencias Visuales del Ambiente (Capturas Reales)
+
+### Swagger UI — Backend API (`http://localhost:8000/api/v1/docs`)
+![Swagger API PorciTech](./evidencias/ENV_01_swagger_api.png)
+
+### Swagger UI — Visión Artificial (`http://127.0.0.1:8001/docs`)
+![Swagger Visión Artificial](./evidencias/ENV_02_swagger_vision.png)

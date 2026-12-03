@@ -19,4 +19,18 @@
 | **EX-009** | CP-009 | 2026-12-03 / Santiago Avirama | `api:8000` + `vision:8001` | `/pesajes/calibracion` `200 OK` (`calibrado: true`, `6.6 px/cm`, `DICT_4X4_100`, `yolo_activo: true`, **`xgboost_activo: false`**); imagen corrupta rechazada `422`. | **Fallido** | `./evidencias/EX-009_vision_aruco_corrupta.json` | Imagen corrupta manejada bien, pero se registra **`BUG-004`** (`xgboost_activo: false` en runtime). |
 | **EX-010** | CP-010 | 2026-12-03 / Santiago Avirama | `porcitech-api:8000` v4.1.0 | `_sanitize_excel_cell` antepuso `'` a `=CMD`, `+2+2`, `-1+1`, `@SUM`; `GET /reportes/exportar?formato=xlsx` retornó `200 OK` (`10,899 bytes`, MIME Excel válido). | **Aprobado** | `./evidencias/EX-010_reportes_formula_injection.json` | Protección Formula Injection verificada. |
 | **EX-011** | CP-011 | 2026-12-03 / Santiago Avirama | Docker Compose (4 servicios) | Latencias reales: `/health` **`8.14 ms`**, `/dashboard/kpis` **`8.22 ms`**, `/animales` **`9.04 ms`**, `/inventario/items` **`7.89 ms`**; `pg_dump` **`286,945 bytes`**. | **Aprobado** | `./evidencias/EX-011_latencias_humo.json` | Muy por debajo del umbral `< 1000 ms`. |
-| **EX-012** | CP-012 | 2026-12-03 / Santiago Avirama | `frontend:3000` + Flutter 3.44.9 | Web `/` y `/login` `200 OK` (`12,381 bytes`); `flutter test` en `porcitech_mobile`: **`86/86` pruebas aprobadas en 5 s**. | **Aprobado** | `./evidencias/EX-012_web_disponibilidad.json` | Cobertura completa Web + App Móvil. |
+| **EX-012** | CP-012 | 2026-12-03 / Santiago Avirama | `frontend:3000` + Flutter 3.44.9 | Web `/` y `/login` `200 OK` (`12,381 bytes`); `flutter test` en `porcitech_mobile`: **`86/86` pruebas aprobadas en 5 s**. | **Aprobado** | `./evidencias/EX-012_web_disponibilidad.json` + PNGs | Cobertura completa Web + App Móvil. |
+
+---
+
+## Evidencias Visuales de Ejecución (Capturas Reales PNG)
+
+### EX-001 — Portal Web Login (`http://localhost:3000/login`)
+![Login Web PorciTech](./evidencias/EX-001_web_login.png)
+
+### EX-005 — Pasaporte Sanitario QR Público sin sesión (`http://localhost:3000/trace/POR-2026-021`)
+![Pasaporte QR Público](./evidencias/EX-005_pasaporte_qr_publico.png)
+
+### EX-012 — Responsividad Móvil `390x844 px` (Login y Pasaporte QR)
+![Login Móvil 390x844](./evidencias/EX-012_web_login_mobile_390x844.png)
+![Pasaporte QR Móvil 390x844](./evidencias/EX-012_trace_mobile_390x844.png)
