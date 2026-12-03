@@ -1,0 +1,11 @@
+{
+  "timestamp_utc": "2026-12-03T18:13:04.976043+00:00",
+  "caso": "CP-007",
+  "requisito": "RF-06",
+  "id_local": "618c3fd7-300c-4126-9de9-5dff92d637f8",
+  "envio_1_status": 201,
+  "envio_1_id": null,
+  "envio_2_status": 201,
+  "envio_2_id": null,
+  "mismo_registro_sin_duplicar": true
+}

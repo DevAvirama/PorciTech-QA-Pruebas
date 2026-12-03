@@ -1,0 +1,11 @@
+{
+  "timestamp_utc": "2026-12-03T18:11:27.715327+00:00",
+  "caso": "CP-006",
+  "requisito": "RF-05",
+  "arete_sintetico": "PT-QA-9DF29B",
+  "creacion_status": 500,
+  "duplicado_status": 500,
+  "duplicado_body": "{\"detail\":\"(sqlalchemy.dialects.postgresql.asyncpg.Error) invalid input value for enum sexo_animal_enum: \\\"H\\\"\\n[SQL: INSERT INTO animales (id, codigo_arete, codigo_qr, nombre_alias, sexo, raza, fecha_nacimiento, estado, corral_id, id_padre, id_madre",
+  "borrado_corral_ocupado_status": 400,
+  "borrado_corral_body": "{\"detail\":\"No se puede eliminar un corral con animales asignados. Trasládelos primero.\"}"
+}

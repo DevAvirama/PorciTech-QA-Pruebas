@@ -1,18 +1,19 @@
 # Formato 4. Plan de pruebas
 
-> **Actividad:** 3.3.3 Planificar las pruebas  
-> **Aprendiz:** Santiago Avirama
+> **Actividad de la guía:** 3.3.3 Planificar las pruebas  
+> **Aprendiz:** Santiago Avirama  
+> **Fecha:** 2026-12-03
 
 | Campo | Definición |
 | :--- | :--- |
-| Identificador / versión del plan | `PLAN-QA-PORCITECH-v1.0` |
-| Objetivo y alcance | |
-| Elementos dentro y fuera del alcance | |
-| Estrategia y tipos de prueba | |
-| Ambiente, herramientas y configuración | |
-| Roles y responsabilidades | Santiago Avirama (Analista y Ejecutor QA) |
-| Riesgos y contingencias | |
-| Criterios de entrada | |
-| Criterios de suspensión / reanudación | |
-| Criterios de salida y aceptación | |
-| Cronograma y entregables | |
+| **Identificador / versión del plan** | `PLAN-QA-PORCITECH-v1.0` |
+| **Objetivo y alcance** | Verificar y validar de forma integral los 4 componentes de **PorciTech 4.0** (Backend FastAPI, Portal Web Next.js, App Móvil Flutter y Visión Artificial sobre PostgreSQL 16/TimescaleDB), comprobando 12 requisitos críticos (`RF-01..RF-08` y `RNF-01..RNF-04`) mediante pruebas manuales, estáticas, exploratorias y automatizadas con trazabilidad completa. |
+| **Elementos dentro y fuera del alcance** | **Dentro del alcance:** API REST `/api/v1/` (Auth/RBAC, Animales, Corrales, Sanidad/FEFO, Pesajes, Reportes), Portal Web (`/login`, `/dashboard`, `/trace/[id]`), App Móvil Flutter (análisis estático, tests unitarios/widgets y lógica Offline/Outbox), Motor de Visión Artificial (Huxley/XGBoost/ArUco/endpoint visión) y despliegue Docker + respaldo `pg_dump`.<br>**Fuera del alcance:** Hardware RFID/NFC, autómatas PLC de tolvas, plataforma externa SIGMA del ICA y envío real de correos a servidores SMTP externos productivos. |
+| **Estrategia y tipos de prueba** | Enfoque basado en riesgo priorizando integridad sanitaria (ICA/FEFO), seguridad (JWT/RBAC/Formula Injection), exactitud biométrica y operación offline. Se combinan:<br>1. **Pruebas estáticas:** `flutter analyze` y revisión de requisitos/código.<br>2. **Pruebas de humo:** verificación de contenedores Docker y `/health`.<br>3. **Pruebas funcionales y no funcionales (Caja Negra/Blanca):** 12 casos `CP-001..CP-012` aplicando partición de equivalencia, valores límite, tablas de decisión y transición de estados.<br>4. **Pruebas automatizadas:** suite `pytest` (API + Visión Artificial + Seguridad) y `flutter test` (Móvil).<br>5. **Pruebas de regresión y re-prueba:** sobre defectos críticos corregidos. |
+| **Ambiente, herramientas y configuración** | **SO:** Linux · **Contenedores:** Docker Compose (`porcitech-api:8000`, `porcitech-frontend:3000`, `porcitech-vision:8001`, `porcitech-db:5432/5433`).<br>**BD:** PostgreSQL 16 + TimescaleDB inicializada con `init.sql` y `seed_demo.sql`.<br>**Herramientas QA:** `curl` / `httpx` / Swagger UI, navegador web, `pytest`, Python 3.11+, Flutter SDK (`flutter test`, `flutter analyze`), `pg_dump`, Git/GitHub. |
+| **Roles y responsabilidades** | **Santiago Avirama (Analista y Ejecutor QA):** Análisis de requisitos, planificación, diseño de casos y datos sintéticos, alistamiento de ambiente, ejecución manual/automatizada, reporte de defectos, consolidación de métricas e informe de cierre. |
+| **Riesgos y contingencias** | 1. *Caída o puerto ocupado en Docker:* verificar con `docker ps` y reiniciar contenedor afectado.<br>2. *Contaminación de datos de prueba en BD:* generar respaldo `pg_dump` previo y usar prefijos sintéticos (`PT-QA-*`).<br>3. *Ausencia de cámara RTSP física en laboratorio:* probar pipeline de visión con imágenes sintéticas/controladas y pruebas unitarias sobre Huxley/calibración.<br>4. *Restricción de tiempo (entrega 4:00–5:00 PM):* priorizar los 12 casos de mayor riesgo y automatizar los flujos más repetitivos y estables. |
+| **Criterios de entrada** | 1) Contenedores Docker activos y respondiendo.<br>2) Esquema PostgreSQL/TimescaleDB y datos semilla cargados.<br>3) Formatos 1 al 6 completados y revisados.<br>4) Formato 7 (lista de verificación del ambiente) diligenciado con cumplimiento de ítems críticos. |
+| **Criterios de suspensión / reanudación** | **Suspensión:** Caída irrecuperable de PostgreSQL o del servicio `porcitech-api` que bloquee `>= 30%` de los casos.<br>**Reanudación:** Restablecimiento del servicio verificado mediante `GET /health` (`200 OK`) y prueba de humo exitosa. |
+| **Criterios de salida y aceptación** | 1) `100%` de los 12 casos planificados (`CP-001..CP-012`) ejecutados con evidencia guardada.<br>2) Suite automatizada (`pytest` y `flutter test`) ejecutada con log documentado en Formato 10.<br>3) Todos los defectos detectados registrados en Formato 9 con pasos reproducibles, severidad y prioridad.<br>4) Matriz de trazabilidad (Formato 2) e Informe de cierre (Formato 11) con recomendación sustentada. |
+| **Cronograma y entregables** | **Ejecución 2026-12-03 (12:00–16:30):**<br>- 12:00–13:00: Actividades 3.1 y 3.2.<br>- 13:00–13:45: Formatos 1 al 6 (3.3.1–3.3.4).<br>- 13:45–15:00: Ejecución real, evidencias y defectos (Formatos 7, 8 y 9).<br>- 15:00–15:45: Automatización real `pytest` + `flutter test` (Formato 10).<br>- 15:45–16:30: Informe de cierre (Formatos 11–12), paquete 3.4 y publicación en GitHub. |

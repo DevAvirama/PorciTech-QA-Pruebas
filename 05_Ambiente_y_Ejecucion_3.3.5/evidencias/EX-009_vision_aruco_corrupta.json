@@ -1,0 +1,22 @@
+{
+  "timestamp_utc": "2026-12-03T18:13:05.006339+00:00",
+  "caso": "CP-009",
+  "requisito": "RF-08",
+  "calibracion_estado_status": 200,
+  "calibracion_estado_body": {
+    "calibrado": true,
+    "pixels_per_cm_base1280": 6.6,
+    "tamano_marcador_cm": 10.0,
+    "marcador_id": 0,
+    "diccionario_aruco": "DICT_4X4_100",
+    "resolucion_calibracion": "1280x720",
+    "fecha_calibracion": "2026-11-09T20:18:00.000000+00:00",
+    "yolo_activo": true,
+    "xgboost_activo": false,
+    "camara_id": "dahua_principal",
+    "operador": null,
+    "origen": null
+  },
+  "imagen_corrupta_status": 422,
+  "imagen_corrupta_body": "{\"detail\":\"El archivo enviado no es una imagen JPEG o PNG válida.\"}"
+}

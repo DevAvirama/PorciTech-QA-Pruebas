@@ -1,0 +1,14 @@
+{
+  "timestamp_utc": "2026-12-03T18:13:04.984374+00:00",
+  "caso": "CP-008",
+  "requisito": "RF-07",
+  "area_cm2_prueba": 3000.0,
+  "peso_huxley_kg": 111.45,
+  "peso_area_cero_kg": 0.0,
+  "vision_service_docs_status": 200,
+  "artefactos_ia": {
+    "best_pt_exists": true,
+    "xgboost_json_exists": true,
+    "calibracion_json_exists": true
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "timestamp_utc": "2026-12-03T18:13:05.611213+00:00",
+  "caso": "CP-011",
+  "requisito": "RNF-02, RNF-04",
+  "mediciones": {
+    "health": {
+      "status": 200,
+      "ms": 5.41
+    },
+    "dashboard_kpis": {
+      "status": 200,
+      "ms": 6.32
+    },
+    "animales": {
+      "status": 200,
+      "ms": 6.11
+    },
+    "inventario_items": {
+      "status": 200,
+      "ms": 5.9
+    }
+  }
+}

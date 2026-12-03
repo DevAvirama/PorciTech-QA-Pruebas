@@ -1,0 +1,12 @@
+{
+  "timestamp_utc": "2026-12-03T18:13:04.709280+00:00",
+  "caso": "CP-002",
+  "requisito": "RF-01",
+  "operario_get_usuarios_status": 403,
+  "operario_get_usuarios_detail": {
+    "detail": "Permiso insuficiente. Requiere uno de los siguientes roles: administrador"
+  },
+  "admin_get_usuarios_status": 200,
+  "total_usuarios_admin": 7,
+  "hallazgo_operario_exportar_reporte_status": 200
+}

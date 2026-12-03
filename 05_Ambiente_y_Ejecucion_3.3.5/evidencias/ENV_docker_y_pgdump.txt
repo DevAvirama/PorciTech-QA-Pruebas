@@ -1,0 +1,13 @@
+# Evidencia de Ambiente — Contenedores Docker y Respaldo PostgreSQL (Formato 7)
+Fecha: 2026-12-03 13:05–13:11 COT
+
+## 1. docker ps
+NAMES                STATUS                   PORTS
+porcitech-api        Up 4 minutes (healthy)   0.0.0.0:8000->8000/tcp
+porcitech-db         Up 4 minutes (healthy)   0.0.0.0:5434->5432/tcp, [::]:5434->5432/tcp
+porcitech-vision     Up 4 minutes             127.0.0.1:8001->8001/tcp
+porcitech-frontend   Up 5 hours (healthy)     0.0.0.0:3000->3000/tcp
+
+## 2. Respaldo lógico PostgreSQL (pg_dump)
+Comando: docker exec porcitech-db pg_dump -U postgres -d porcitech_db | wc -c
+Resultado: 286945 bytes (~280.2 KB), exit code 0.

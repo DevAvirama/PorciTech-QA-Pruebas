@@ -1,0 +1,10 @@
+{
+  "timestamp_utc": "2026-12-03T18:13:04.887471+00:00",
+  "caso": "CP-005",
+  "requisito": "RF-04",
+  "qr_probado": "POR-2026-021",
+  "api_publica_status": 200,
+  "web_trace_status": 200,
+  "api_qr_inexistente_status": 404,
+  "expone_datos_sensibles": false
+}
