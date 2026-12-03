@@ -20,6 +20,15 @@
 
 ## Evidencias Visuales del Ambiente (Capturas Reales)
 
+### Contenedores Docker Activos (`docker compose ps`)
+![Contenedores Docker PorciTech](./evidencias/ENV_00_docker_ps.png)
+
+### Prueba de Humo `/health` y Logs de `porcitech-api`
+![Health y Logs API](./evidencias/ENV_03_api_health_y_logs.png)
+
+### Respaldo Preventivo PostgreSQL (`pg_dump`)
+![Respaldo pg_dump](./evidencias/ENV_04_pg_dump.png)
+
 ### Swagger UI — Backend API (`http://localhost:8000/api/v1/docs`)
 ![Swagger API PorciTech](./evidencias/ENV_01_swagger_api.png)
 

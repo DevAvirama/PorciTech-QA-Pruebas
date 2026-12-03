@@ -25,11 +25,20 @@
 
 ## Evidencias Visuales de Ejecución (Capturas Reales PNG)
 
-### EX-001 — Portal Web Login (`http://localhost:3000/login`)
+### EX-001 — Login JWT en Swagger UI (Válido `200` e Inválido `400`) y Portal Web
+![Login Válido Swagger](./evidencias/EX-001a_santiago_login_valido.png)
+![Login Inválido Swagger](./evidencias/EX-001b_santiago_login_invalido.png)
 ![Login Web PorciTech](./evidencias/EX-001_web_login.png)
+
+### EX-002 — Control RBAC como Operario en Swagger (`/usuarios` 403 vs `/reportes/exportar` 200 — BUG-002)
+![RBAC Operario Bloqueado 403](./evidencias/EX-002a_santiago_rbac_usuarios_403.png)
+![RBAC Bug-002 Reporte 200](./evidencias/EX-002b_santiago_rbac_bug002_reporte_200.png)
 
 ### EX-005 — Pasaporte Sanitario QR Público sin sesión (`http://localhost:3000/trace/POR-2026-021`)
 ![Pasaporte QR Público](./evidencias/EX-005_pasaporte_qr_publico.png)
+
+### EX-006 / BUG-001 — Error HTTP 500 con fuga SQL en `POST /api/v1/animales` (`sexo="H"`)
+![BUG-001 Error 500 SQL](./evidencias/BUG-001_santiago_animales_500.png)
 
 ### EX-012 — Responsividad Móvil `390x844 px` (Login y Pasaporte QR)
 ![Login Móvil 390x844](./evidencias/EX-012_web_login_mobile_390x844.png)

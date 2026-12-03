@@ -13,11 +13,14 @@
 | **Herramienta / versión** | `pytest 9.2.0` · `Python 3.14.10` · `httpx` (`porcitech-backend/.venv`) |
 | **Caso automatizado y requisito asociado** | `CP-001` a `CP-012` cubriendo `RF-01..RF-08` y `RNF-01..RNF-04` (12 pruebas repetibles). |
 | **Precondiciones y datos** | Contenedores Docker activos (`porcitech-api:8000`, `porcitech-frontend:3000`, `porcitech-vision:8001`, `porcitech-db:5434`); datos sintéticos `DT-01..DT-15` (sin PII). |
-| **Código / ubicación del script** | `./scripts/test_porcitech_qa_suite.py` |
-| **Comando / procedimiento de ejecución** | `porcitech-backend/.venv/bin/pytest -v PruebasCalidadSoftware/PorciTech-QA-Pruebas/07_Automatizacion_3.3.7/scripts/test_porcitech_qa_suite.py` |
-| **Resultado de ejecución** | **12 passed in 2.00s** (100% de la suite automatizada de regresión ejecutada exitosamente y generando automáticamente los archivos JSON de evidencia `EX-001..EX-012`). |
-| **Captura / reporte / log** | `./scripts/pytest_y_flutter_report.txt` y carpeta `../05_Ambiente_y_Ejecucion_3.3.5/evidencias/EX-*.json` |
+| **Código / ubicación del script** | `./scripts/mis_pruebas_santiago.py` (autoría propia) y `./scripts/test_porcitech_qa_suite.py` (suite completa) |
+| **Comando / procedimiento de ejecución** | `porcitech-backend/.venv/bin/pytest -v mis_pruebas_santiago.py` (y suite completa de 12 casos) |
+| **Resultado de ejecución** | **2 passed** (`mis_pruebas_santiago.py`) y **12 passed in 2.00s** (suite completa), generando evidencias JSON `EX-001..EX-012`. |
+| **Captura / reporte / log** | `./scripts/pytest_y_flutter_report.txt` y `../05_Ambiente_y_Ejecucion_3.3.5/evidencias/EX-AUTO_02_santiago_terminal.png` |
 | **Limitaciones y mantenimiento requerido** | 1) Depende de que los contenedores Docker estén arriba y del límite de peticiones por minuto (`RATE_LIMIT_LOGIN` = `429` si se ejecuta repetidamente en menos de 60 s).<br>2) No reemplaza pruebas visuales/exploratorias de UX en navegador real ni pruebas con cámara RTSP física.<br>3) Requiere actualizar endpoints o esquemas si la API cambia de versión (`/api/v2/`). |
+
+### Evidencia de Ejecución en Terminal (`mis_pruebas_santiago.py`)
+![Ejecución Pytest en Terminal](../05_Ambiente_y_Ejecucion_3.3.5/evidencias/EX-AUTO_02_santiago_terminal.png)
 
 ---
 
