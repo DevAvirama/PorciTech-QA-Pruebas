@@ -1,0 +1,8 @@
+{
+  "timestamp_utc": "2026-12-03T22:05:45.854079+00:00",
+  "caso": "CP-012",
+  "requisito": "RNF-03",
+  "web_root_status": 200,
+  "web_login_status": 200,
+  "html_bytes": 12381
+}

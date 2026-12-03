@@ -1,0 +1,17 @@
+{
+  "timestamp_utc": "2026-12-03T22:05:45.593350+00:00",
+  "caso": "CP-004",
+  "requisito": "RF-03",
+  "limites_endpoint": {
+    "peso_min_kg": 0.5,
+    "peso_max_kg": 500.0,
+    "margen_futuro_captura_min": 10,
+    "zona_horaria_granja": "America/Bogota",
+    "web_pesaje_foto_habilitado": true,
+    "movil_pesaje_ia_persistir": true
+  },
+  "peso_24_5_status": 201,
+  "peso_negativo_status": 422,
+  "peso_9500_status": 422,
+  "peso_9500_body": "{\"detail\":\"peso_kg debe estar entre 0.5 y 500.0 kg (recibido 9500.0).\",\"codigo\":\"peso_fuera_de_rango\"}"
+}

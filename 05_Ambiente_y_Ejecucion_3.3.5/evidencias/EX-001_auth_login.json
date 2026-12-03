@@ -1,0 +1,12 @@
+{
+  "timestamp_utc": "2026-12-03T22:05:44.645702+00:00",
+  "caso": "CP-001",
+  "requisito": "RF-01",
+  "login_valido_status": 200,
+  "login_valido_ms": 206.7,
+  "tiene_access_token": true,
+  "login_invalido_status": 400,
+  "login_invalido_body": {
+    "detail": "Credenciales incorrectas"
+  }
+}

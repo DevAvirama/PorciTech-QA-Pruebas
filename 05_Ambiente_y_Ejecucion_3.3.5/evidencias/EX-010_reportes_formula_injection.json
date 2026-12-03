@@ -1,0 +1,15 @@
+{
+  "timestamp_utc": "2026-12-03T22:05:45.785697+00:00",
+  "caso": "CP-010",
+  "requisito": "RNF-01",
+  "sanitizacion_unitaria": {
+    "=CMD|' /C calc'!A0": "'=CMD|' /C calc'!A0",
+    "+2+2": "'+2+2",
+    "-1+1": "'-1+1",
+    "@SUM(A1)": "'@SUM(A1)",
+    "Texto seguro": "Texto seguro"
+  },
+  "exportar_xlsx_status": 200,
+  "content_type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+  "bytes_xlsx": 10902
+}
